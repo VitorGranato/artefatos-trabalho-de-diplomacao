@@ -1,0 +1,23 @@
+# Modelo do prompt enviado ao Claude (uma chamada por resposta, sem prompt de sistema).
+# Gerado a partir da função montar_prompt() de avaliar.py.
+# [MATERIAL] = conteúdo integral de entrada/material_v1.0.txt
+# [RESPOSTA] = texto da resposta do participante (não publicado, por privacidade)
+# {codigo}   = código da resposta (R01 a R09)
+# As linhas iniciadas por # não fazem parte do prompt.
+
+<material_do_avaliador>
+[MATERIAL]
+</material_do_avaliador>
+
+<resposta codigo="{codigo}">
+[RESPOSTA]
+</resposta>
+
+Avalie a resposta {codigo} conforme o material do avaliador acima. Devolva a avaliação somente como um objeto JSON, sem nenhum texto antes ou depois, com exatamente esta estrutura e nesta ordem (em cada critério, a justificativa vem antes do nível):
+
+{
+  "CT": {"justificativa": "<texto>", "nivel": <inteiro de 1 a 4>},
+  "CO": {"justificativa": "<texto>", "nivel": <inteiro de 1 a 4>},
+  "EX": {"justificativa": "<texto>", "nivel": <inteiro de 1 a 4>},
+  "nota_geral": {"justificativa": "<texto>", "nota": <inteiro de 0 a 10>}
+}

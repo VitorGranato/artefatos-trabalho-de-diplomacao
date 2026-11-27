@@ -1,0 +1,63 @@
+[2026-11-16T16:11:33-03:00] ======================================================================
+[2026-11-16T16:11:33-03:00] Início: modo AVALIAÇÃO REAL (9 respostas x 5 execuções)
+[2026-11-16T16:11:33-03:00] Modelo claude-opus-5-5 | effort medium | max_tokens 16000 | sem temperatura | sem prompt de sistema
+[2026-11-16T16:11:33-03:00] SDK anthropic 2.8.0 | Python 3.13.7 | Windows-11-10.0.26200-SP0
+[2026-11-16T16:11:33-03:00] sha256 material_v1.0.txt: 53426970fd6a49217dc133584bac726e55ee7e21e4ba40e58160f03497e7a1f0
+[2026-11-16T16:11:33-03:00] sha256 R01.txt: fe379f3782fbdc6606d2676a4cdcc37db2890c91bc29fbd1eabb2ffb61e4d1f8
+[2026-11-16T16:11:33-03:00] sha256 R02.txt: 01b2ecdd51f8ac648605d4edbf69ddf160b4d05ba35875c72d835b9e7922e757
+[2026-11-16T16:11:33-03:00] sha256 R03.txt: 651ade7bfe009ff0668f5b153647fe29fbb4b4b4ad1cf30ffe3eebdd30f72b87
+[2026-11-16T16:11:33-03:00] sha256 R04.txt: 5662dbd4ced5a66354ed92032e7c6fab4df3e4c6c01de433486c51c4d94f5e8c
+[2026-11-16T16:11:33-03:00] sha256 R05.txt: 81f52a9daa1ac438cba37e90109275044a292886c7df2496f7314e7faa1b2f63
+[2026-11-16T16:11:33-03:00] sha256 R06.txt: 40226f290638bb685dd6c5a05e5c39ac905e08085e66fe121314dc3f12a3bdf6
+[2026-11-16T16:11:33-03:00] sha256 R07.txt: 694c305be8717adfaa8eff0341bdd1d944d1387a7b159ee6e8f07247a54bcee3
+[2026-11-16T16:11:33-03:00] sha256 R08.txt: 1884bd0e318b9d4bad9649e6d9a7d0976a64b5776e9423fe93ae4e2d78503e25
+[2026-11-16T16:11:33-03:00] sha256 R09.txt: 3f4a86562461de9797c07676b225e126c4e35c014a683b3abe732c11d15d9afc
+[2026-11-16T16:11:33-03:00] Confirmação do pesquisador: nenhuma planilha de professor aberta até o início desta execução.
+[2026-11-16T16:11:47-03:00] R01 exec1 tentativa 1: ok | CT=4 CO=4 EX=3 nota=8 | tokens entrada=5160 saída=1326 | ~US$ 0.0472
+[2026-11-16T16:12:00-03:00] R02 exec1 tentativa 1: ok | CT=4 CO=4 EX=2 nota=7 | tokens entrada=6104 saída=1174 | ~US$ 0.0479
+[2026-11-16T16:12:07-03:00] R03 exec1 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5542 saída=670 | ~US$ 0.0356
+[2026-11-16T16:12:13-03:00] R04 exec1 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5266 saída=613 | ~US$ 0.0333
+[2026-11-16T16:12:30-03:00] R05 exec1 tentativa 1: ok | CT=3 CO=3 EX=2 nota=6 | tokens entrada=5624 saída=1671 | ~US$ 0.0559
+[2026-11-16T16:12:48-03:00] R06 exec1 tentativa 1: ok | CT=1 CO=3 EX=3 nota=2 | tokens entrada=5532 saída=1700 | ~US$ 0.0561
+[2026-11-16T16:12:58-03:00] R07 exec1 tentativa 1: ok | CT=3 CO=4 EX=4 nota=8 | tokens entrada=5421 saída=986 | ~US$ 0.0414
+[2026-11-16T16:13:14-03:00] R08 exec1 tentativa 1: ok | CT=1 CO=1 EX=2 nota=1 | tokens entrada=4770 saída=1521 | ~US$ 0.0495
+[2026-11-16T16:13:24-03:00] R09 exec1 tentativa 1: ok | CT=4 CO=3 EX=3 nota=8 | tokens entrada=5597 saída=947 | ~US$ 0.0413
+[2026-11-16T16:13:35-03:00] R01 exec2 tentativa 1: ok | CT=4 CO=4 EX=3 nota=9 | tokens entrada=5160 saída=1095 | ~US$ 0.0425
+[2026-11-16T16:13:45-03:00] R02 exec2 tentativa 1: ok | CT=4 CO=4 EX=2 nota=7 | tokens entrada=6104 saída=1055 | ~US$ 0.0455
+[2026-11-16T16:13:52-03:00] R03 exec2 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5542 saída=644 | ~US$ 0.0350
+[2026-11-16T16:13:59-03:00] R04 exec2 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5266 saída=721 | ~US$ 0.0355
+[2026-11-16T16:14:13-03:00] R05 exec2 tentativa 1: ok | CT=3 CO=3 EX=2 nota=7 | tokens entrada=5624 saída=1479 | ~US$ 0.0521
+[2026-11-16T16:14:31-03:00] R06 exec2 tentativa 1: ok | CT=1 CO=3 EX=2 nota=2 | tokens entrada=5532 saída=1643 | ~US$ 0.0550
+[2026-11-16T16:14:42-03:00] R07 exec2 tentativa 1: ok | CT=3 CO=4 EX=4 nota=9 | tokens entrada=5421 saída=1032 | ~US$ 0.0423
+[2026-11-16T16:14:54-03:00] R08 exec2 tentativa 1: ok | CT=1 CO=1 EX=2 nota=1 | tokens entrada=4770 saída=1185 | ~US$ 0.0428
+[2026-11-16T16:15:05-03:00] R09 exec2 tentativa 1: ok | CT=4 CO=3 EX=3 nota=8 | tokens entrada=5597 saída=1067 | ~US$ 0.0437
+[2026-11-16T16:15:15-03:00] R01 exec3 tentativa 1: ok | CT=4 CO=4 EX=3 nota=9 | tokens entrada=5160 saída=1086 | ~US$ 0.0424
+[2026-11-16T16:15:26-03:00] R02 exec3 tentativa 1: ok | CT=4 CO=4 EX=2 nota=7 | tokens entrada=6104 saída=1071 | ~US$ 0.0458
+[2026-11-16T16:15:33-03:00] R03 exec3 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5542 saída=660 | ~US$ 0.0354
+[2026-11-16T16:15:39-03:00] R04 exec3 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5266 saída=691 | ~US$ 0.0349
+[2026-11-16T16:15:56-03:00] R05 exec3 tentativa 1: ok | CT=3 CO=3 EX=2 nota=6 | tokens entrada=5624 saída=1685 | ~US$ 0.0562
+[2026-11-16T16:16:12-03:00] R06 exec3 tentativa 1: ok | CT=1 CO=3 EX=3 nota=2 | tokens entrada=5532 saída=1597 | ~US$ 0.0541
+[2026-11-16T16:16:23-03:00] R07 exec3 tentativa 1: ok | CT=3 CO=4 EX=4 nota=8 | tokens entrada=5421 saída=1139 | ~US$ 0.0445
+[2026-11-16T16:16:36-03:00] R08 exec3 tentativa 1: ok | CT=1 CO=1 EX=2 nota=1 | tokens entrada=4770 saída=1210 | ~US$ 0.0433
+[2026-11-16T16:16:48-03:00] R09 exec3 tentativa 1: ok | CT=4 CO=3 EX=3 nota=8 | tokens entrada=5597 saída=1217 | ~US$ 0.0467
+[2026-11-16T16:17:01-03:00] R01 exec4 tentativa 1: ok | CT=4 CO=4 EX=3 nota=9 | tokens entrada=5160 saída=1285 | ~US$ 0.0463 | avisos: JSON veio dentro de cercas de código (aceito)
+[2026-11-16T16:17:12-03:00] R02 exec4 tentativa 1: ok | CT=4 CO=4 EX=2 nota=7 | tokens entrada=6104 saída=1099 | ~US$ 0.0464
+[2026-11-16T16:17:19-03:00] R03 exec4 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5542 saída=694 | ~US$ 0.0360
+[2026-11-16T16:17:26-03:00] R04 exec4 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5266 saída=739 | ~US$ 0.0358
+[2026-11-16T16:17:43-03:00] R05 exec4 tentativa 1: ok | CT=3 CO=3 EX=2 nota=6 | tokens entrada=5624 saída=1649 | ~US$ 0.0555
+[2026-11-16T16:18:01-03:00] R06 exec4 tentativa 1: ok | CT=1 CO=3 EX=2 nota=2 | tokens entrada=5532 saída=1701 | ~US$ 0.0561
+[2026-11-16T16:18:11-03:00] R07 exec4 tentativa 1: ok | CT=3 CO=4 EX=4 nota=8 | tokens entrada=5421 saída=1016 | ~US$ 0.0420
+[2026-11-16T16:18:25-03:00] R08 exec4 tentativa 1: ok | CT=1 CO=1 EX=2 nota=1 | tokens entrada=4770 saída=1397 | ~US$ 0.0470
+[2026-11-16T16:18:39-03:00] R09 exec4 tentativa 1: ok | CT=4 CO=3 EX=3 nota=8 | tokens entrada=5597 saída=1356 | ~US$ 0.0495
+[2026-11-16T16:18:50-03:00] R01 exec5 tentativa 1: ok | CT=4 CO=4 EX=3 nota=9 | tokens entrada=5160 saída=1080 | ~US$ 0.0422
+[2026-11-16T16:19:02-03:00] R02 exec5 tentativa 1: ok | CT=4 CO=4 EX=2 nota=7 | tokens entrada=6104 saída=1141 | ~US$ 0.0472
+[2026-11-16T16:19:08-03:00] R03 exec5 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5542 saída=658 | ~US$ 0.0353
+[2026-11-16T16:19:15-03:00] R04 exec5 tentativa 1: ok | CT=4 CO=4 EX=4 nota=10 | tokens entrada=5266 saída=656 | ~US$ 0.0342
+[2026-11-16T16:19:31-03:00] R05 exec5 tentativa 1: ok | CT=3 CO=3 EX=2 nota=6 | tokens entrada=5624 saída=1581 | ~US$ 0.0541
+[2026-11-16T16:19:50-03:00] R06 exec5 tentativa 1: ok | CT=1 CO=3 EX=3 nota=2 | tokens entrada=5532 saída=1819 | ~US$ 0.0585
+[2026-11-16T16:20:01-03:00] R07 exec5 tentativa 1: ok | CT=3 CO=4 EX=4 nota=8 | tokens entrada=5421 saída=1061 | ~US$ 0.0429
+[2026-11-16T16:20:12-03:00] R08 exec5 tentativa 1: ok | CT=1 CO=1 EX=2 nota=1 | tokens entrada=4770 saída=1008 | ~US$ 0.0392
+[2026-11-16T16:20:24-03:00] R09 exec5 tentativa 1: ok | CT=4 CO=3 EX=3 nota=8 | tokens entrada=5597 saída=1233 | ~US$ 0.0470
+[2026-11-16T16:20:24-03:00] Chamadas nesta sessão: 45 | tokens entrada=245080 saída=52058 | custo estimado ~US$ 2.02
+[2026-11-16T16:20:24-03:00] Consolidação: notas_claude.csv (45 linhas) e notas_claude_mediana.csv (9 linhas).
+[2026-11-16T16:20:24-03:00] Fim.

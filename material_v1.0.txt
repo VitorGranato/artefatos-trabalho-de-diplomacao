@@ -1,0 +1,157 @@
+Material do avaliador
+Avaliação de soluções em C para busca em árvore binária de busca (BST)
+Versão 1.0, congelada em 06/11/2026
+
+Este material contém as instruções de avaliação, o enunciado exatamente como foi apresentado aos participantes e a rubrica. As respostas estão identificadas apenas por código (R01, R02…), em ordem previamente sorteada, e devem ser avaliadas na planilha que acompanha este material.
+
+1. Instruções
+
+1 Leia o enunciado (Seção 2) antes da primeira resposta.
+2 Julgue cada resposta contra a rubrica, não em comparação com as outras respostas.
+3 Avalie pela leitura, sem compilar nem executar o código. O avaliador automatizado não executa código, e os dois lados precisam da mesma informação.
+4 Para cada critério, escreva primeiro a justificativa (1 a 2 frases) e depois o nível (1 a 4).
+5 Ao final, atribua a nota geral (0 a 10) pelas faixas da Seção 6, com uma justificativa curta. A nota geral não é soma nem média dos critérios: é um julgamento global da resposta.
+6 Use a tabela da Seção 5 para decidir em qual critério cada defeito pesa. Em dúvida entre dois níveis, registre a dúvida na justificativa.
+7 Não converse com os outros avaliadores sobre as respostas até devolver a planilha.
+8 Dúvidas sobre a interpretação da rubrica: decida pelo seu julgamento e registre-a na justificativa. O pesquisador responde apenas a dúvidas operacionais (acesso aos arquivos, prazo), pelo e-mail vitorgranatotd@gmail.com.
+
+2. Enunciado apresentado aos participantes
+
+Reproduzido literalmente, como apareceu no formulário.
+
+========================================================================
+EXERCÍCIO: BUSCA EM ÁRVORE BINÁRIA DE BUSCA (BST) EM C
+
+Considere uma Árvore Binária de Busca (BST), na qual os valores menores que o valor de
+um nó estão armazenados à esquerda e os valores maiores, à direita.
+Sua tarefa é implementar, em linguagem C, a busca por um valor nessa árvore utilizando
+ponteiros e recursividade.
+Sua resposta deverá conter três partes:
+
+1) Estratégia de resolução
+Explique brevemente:
+- quais são as condições de parada da função recursiva
+- como o algoritmo decide se deve continuar a busca pela subárvore esquerda ou pela
+  subárvore direita
+
+2) Implementação em C
+Escreva um programa em C contendo:
+(a) a definição da estrutura e do tipo Node
+(b) uma função de busca recursiva com exatamente a seguinte assinatura:
+Node* search(Node* root, int key)
+(c) uma função main curta que demonstre:
+- uma busca bem-sucedida
+- uma uma busca por um valor inexistente na árvore
+A função de busca deve utilizar a propriedade da BST para decidir em qual subárvore
+continuar a busca, sem percorrer desnecessariamente toda a árvore.
+A árvore utilizada no main pode ser montada diretamente no código. Não é necessário
+implementar uma função de inserção.
+
+Exemplo de funcionamento
+Considere a seguinte árvore:
+       10
+      /    \
+    5      15
+
+- Para a chamada search(root, 5) a busca parte do nó 10, segue para a subárvore
+  esquerda e encontra o nó que contém 5. A função retorna o ponteiro para esse nó.
+- Para a chamada search(root, 20), a busca parte de 10, segue para 15 e, em seguida,
+  para a direita. Como encontra um ponteiro vazio, a função retorna NULL.
+
+3) Análise da execução
+Considere a seguinte BST:
+          10
+         /   \
+       5    15
+      /  \       \
+     3   7      20
+Descreva, para cada chamada, o caminho percorrido pela função e o resultado retornado:
+- search(root, 7)
+- search(root, 12)
+
+ORIENTAÇÕES IMPORTANTES
+Resolva o exercício sem utilizar ferramentas de Inteligência Artificial generativa,
+como ChatGPT, Claude, Gemini, GitHub Copilot ou similares.
+Você pode consultar livros, apostilas e documentação de linguagens de programação.
+O uso de IA generativa pode comprometer os resultados da pesquisa.
+Não inclua seu nome, matrícula ou qualquer outra informação pessoal no texto, no
+código ou em seus comentários.
+========================================================================
+
+3. Referência para os descritores
+
+A resposta inteira é avaliada: estratégia de resolução (parte 1), implementação (parte 2) e análise da execução (parte 3).
+
+• Condições de parada esperadas: subárvore vazia (root == NULL) retorna NULL; chave igual à do nó retorna o nó.
+• Regra de decisão: chave menor que a do nó segue para a esquerda; maior, para a direita.
+• Parte 3 (raiz 10; 5 e 15 abaixo dela; 3 e 7 abaixo do 5; 20 à direita do 15): search(root, 7) percorre 10 → 5 → 7 e retorna o ponteiro para o nó 7; search(root, 12) percorre 10 → 15 → subárvore esquerda de 15, que é vazia, e retorna NULL.
+
+4. Critérios e descritores (1 a 4)
+
+São três critérios independentes. Cada um responde a uma pergunta diferente, e nenhum defeito pesa em mais de um (Seção 5).
+
+4.1 Correção técnica (CT): o que está lá funciona e respeita as restrições?
+
+Nível | Descritor
+4 | Busca recursiva correta: para quando a subárvore é vazia ou a chave é encontrada, e desce apenas pela subárvore indicada pela ordenação da BST. Usa o tipo Node e exatamente a assinatura Node* search(Node* root, int key), com ponteiros usados corretamente. No máximo, detalhes sem efeito no comportamento.
+3 | Lógica da busca correta, com um problema menor. Exemplos: nome da função ou do tipo diferente do pedido, com os mesmos tipos e o mesmo comportamento; comparação redundante; erro de digitação trivial que não altera a lógica; detalhe na main que não afeta as buscas.
+2 | Um defeito que viola uma restrição do enunciado ou compromete parte do comportamento. Exemplos: busca nas duas subárvores, sem usar a ordenação; solução iterativa; tipo de retorno ou de parâmetro diferente do pedido (ex.: retorna int ou bool); caminho sem return; main que usa o resultado sem testar NULL (falha na busca por valor inexistente).
+1 | Não há busca funcional. Exemplos: lógica que dá resultado errado em casos simples (ex.: comparação invertida); erro estrutural que impede a compilação (tipos incompatíveis, função inexistente); código de outra tarefa.
+
+4.2 Completude (CO): está tudo lá?
+
+Aqui só se verifica a presença, minimamente desenvolvida. Se o conteúdo está correto, isso é julgado nos outros critérios.
+
+Nível | Descritor
+4 | As três partes estão presentes. A implementação tem a definição da estrutura do nó, a função de busca e uma main que demonstra uma busca bem-sucedida e uma busca por valor inexistente. A parte 3 trata as duas chamadas pedidas.
+3 | Tudo presente, mas falta um elemento secundário pedido. Exemplos: a estratégia não explica as condições de parada ou a regra de decisão; a main demonstra só um dos dois tipos de busca; a parte 3 trata só uma das duas chamadas.
+2 | Falta uma parte da resposta ou um componente da implementação. Exemplos: sem main; sem a parte 3.
+1 | Faltam duas ou mais partes ou componentes, ou a resposta é só um fragmento.
+
+4.3 Explicação (EX): o texto está correto e coerente com o código?
+
+Vale para as partes 1 (estratégia de resolução) e 3 (análise da execução).
+
+Nível | Descritor
+4 | A estratégia está correta e coerente com o código: explica as duas condições de parada (subárvore vazia e chave encontrada) e a decisão de seguir à esquerda ou à direita pela comparação. Na parte 3, o caminho e o resultado de search(root, 7) e de search(root, 12) estão corretos.
+3 | Correta, mas imprecisa em detalhe secundário. Exemplos: dá o resultado das chamadas sem o caminho completo; terminologia frouxa sem erro conceitual; afirma complexidade O(log n) sem ressalvar que depende do balanceamento.
+2 | Um erro conceitual pontual ou uma incoerência com o próprio código. Exemplos: caminho ou resultado errado em uma das duas chamadas; descreve errado uma condição de parada; afirma uma complexidade incorreta (ex.: O(1)).
+1 | Explicação ausente na prática ou errada no essencial. Exemplos: caminho ou resultado errado nas duas chamadas; estratégia que contradiz o código no núcleo.
+
+5. Alocação de defeitos e o que não penalizar
+
+Cada defeito pesa em um único critério, e o nível de cada critério é dado pelo defeito mais grave presente nele. Uma estratégia algorítmica errada pesa só em Correção técnica, mesmo que a explicação a descreva fielmente. A Explicação só perde ponto por erro próprio ou por contradizer o código.
+
+Defeito | Critério
+Falta a main, a definição da estrutura ou uma das 3 partes | Completude
+Estratégia sem as condições de parada ou sem a regra de decisão | Completude
+Parte 3 com só uma das duas chamadas | Completude
+Parte presente, mas só esboçada | Completude (o conteúdo é julgado no critério próprio)
+Solução iterativa (sem recursão) | Correção técnica
+Busca nas duas subárvores (ignora a ordenação da BST) | Correção técnica
+Nome da função ou do tipo diferente do pedido | Correção técnica (nível 3)
+Tipo de retorno ou de parâmetro diferente do pedido | Correção técnica (nível 2)
+Uso do resultado sem testar NULL na main | Correção técnica
+Caminho ou resultado errado na parte 3 | Explicação
+Afirmação incorreta de complexidade | Explicação
+
+Não penalizar:
+• Nomes dos campos da estrutura (ex.: key, valor, data) e dos parâmetros.
+• Árvore da main diferente da do exemplo: o enunciado pede só uma busca bem-sucedida e uma por valor inexistente.
+• Funções auxiliares extras (criar nó, inserir), mesmo não sendo pedidas.
+• Ausência de free na main.
+• Formato das mensagens impressas e idioma dos identificadores e comentários.
+• Quantidade de comentários: estilo de código não é critério desta rubrica.
+• Não mencionar complexidade: o enunciado não pede. Só se julga quando é afirmada.
+
+6. Nota geral (0 a 10)
+
+A nota geral é um julgamento global, atribuído depois dos critérios, mas sem calculá-lo a partir deles. Primeiro escolha a faixa; depois, dentro dela, use o número mais alto quando a resposta estiver mais perto da faixa de cima. A nota é um número inteiro.
+
+Faixa | Descritor
+9–10 | Correta e completa, com explicação correta e coerente. No máximo, detalhes sem efeito.
+7–8 | Busca correta e restrições respeitadas, com falhas menores em completude ou na explicação.
+5–6 | A busca funciona, mas com um defeito relevante: viola uma restrição (ex.: iterativa), ignora a ordenação da BST ou falta uma parte da resposta.
+3–4 | Defeito que compromete o comportamento em parte dos casos (ex.: falha na busca por valor inexistente), ou várias lacunas ao mesmo tempo.
+1–2 | Erro fundamental (ex.: não encontra um valor presente na árvore) e pouco aproveitável.
+0 | Nada avaliável em relação à tarefa.
