@@ -14,7 +14,7 @@ Voluntários enviaram, por formulário on-line, soluções em C para a busca rec
 
 | Arquivo | Descrição |
 |---|---|
-| `material/Material_do_avaliador_v1.0.pdf` | Material entregue aos avaliadores: instruções, enunciado apresentado aos participantes, referência para os descritores, rubrica (critérios CT, CO e EX) e faixas da nota geral. Versão 1.0, congelada em 06/11/2026. |
+| `Material_do_avaliador_v1.0.pdf` | Material entregue aos avaliadores: instruções, enunciado apresentado aos participantes, referência para os descritores, rubrica (critérios CT, CO e EX) e faixas da nota geral. Versão 1.0, congelada em 06/11/2026. |
 | `entrada/material_v1.0.txt` | Texto do mesmo material, extraído do PDF, exatamente como foi enviado ao LLM. |
 | `modelo_prompt.txt` | Estrutura do prompt de cada chamada à API, com marcadores no lugar do material e da resposta. |
 | `avaliar.py` | Script da avaliação pelo LLM: monta o prompt, chama a API (9 respostas × 5 execuções), valida o JSON devolvido, grava as saídas brutas e consolida as notas pela mediana. |
